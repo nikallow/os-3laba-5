@@ -1,0 +1,53 @@
+853095 execve("./program1", ["./program1"], 0x7ffee7ccfb50 /* 88 vars */) = 0
+853095 newfstatat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=87943, ...}, 0) = 0
+853095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+853095 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=87943, ...}) = 0
+853095 mmap(NULL, 87943, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f38649cf000
+853095 close(3</etc/ld.so.cache>)       = 0
+853095 brk(NULL)                        = 0x3bf0000
+853095 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f38649cd000
+853095 readlinkat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/proc/self/exe", "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/program1", 4096) = 57
+853095 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+853095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/glibc-hwcaps/x86-64-v3/libimpl1.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+853095 newfstatat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/glibc-hwcaps/x86-64-v3/", 0x7ffc6d11e4f0, 0) = -1 ENOENT (No such file or directory)
+853095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/glibc-hwcaps/x86-64-v2/libimpl1.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+853095 newfstatat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/glibc-hwcaps/x86-64-v2/", 0x7ffc6d11e4f0, 0) = -1 ENOENT (No such file or directory)
+853095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so", O_RDONLY|O_CLOEXEC) = 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>
+853095 read(3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0`-\0\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0#\0\"\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0(\6\0\0\0\0\0\0(\6\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\321\2\0\0\0\0\0\0\321\2\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\340\35\0\0\0\0\0\0\340-\0\0\0\0\0\0\340-\0\0\0\0\0\0000\2\0\0\0\0\0\08\2\0\0\0\0\0\0\0\20\0\0\0\0\0\0\2\0\0\0\6\0\0\0\370\35\0\0\0\0\0\0\370-\0\0\0\0\0\0"..., 1024) = 1024
+853095 fstat(3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>, {st_mode=S_IFREG|0755, st_size=13856, ...}) = 0
+853095 mmap(NULL, 12312, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>, 0) = 0x7f38649c9000
+853095 mmap(0x7f38649ca000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>, 0x1000) = 0x7f38649ca000
+853095 mmap(0x7f38649cb000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>, 0x1000) = 0x7f38649cb000
+853095 close(3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>) = 0
+853095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+853095 newfstatat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=87943, ...}, 0) = 0
+853095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libc.so.6>
+853095 read(3</usr/lib64/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0 \325\7\0\0\0\0\0@\0\0\0\0\0\0\0H\2&\0\0\0\0\0\0\0\0\0@\08\0\16\0@\0E\0D\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0@\325\4\0\0\0\0\0@\325\4\0\0\0\0\0@\325\4\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\200\227\7\0\0\0\0\0\200\227\7\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\240\7\0\0\0\0\0\0\240\7\0\0\0\0\0"..., 1024) = 1024
+853095 fstat(3</usr/lib64/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2495368, ...}) = 0
+853095 mmap(NULL, 2087760, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0) = 0x7f38647cb000
+853095 mmap(0x7f3864845000, 1531904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x7a000) = 0x7f3864845000
+853095 mmap(0x7f38649bb000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x1ef000) = 0x7f38649bb000
+853095 mmap(0x7f38649c1000, 31568, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f38649c1000
+853095 close(3</usr/lib64/libc.so.6>)   = 0
+853095 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f38647c8000
+853095 arch_prctl(ARCH_SET_FS, 0x7f38647c8740) = 0
+853095 set_tid_address(0x7f38647c8d68)  = 853095
+853095 set_robust_list(0x7f38647c8a20, 24) = 0
+853095 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0
+853095 getrandom("\x36\x67\x01\x1c\xef\x14\x8d\x5c\xcd\x30\xe3\x8f\x43\x3f\xa0\x1e", 16, GRND_NONBLOCK) = 16
+853095 mprotect(0x7f38649bb000, 16384, PROT_READ) = 0
+853095 mprotect(0x7f38649cb000, 4096, PROT_READ) = 0
+853095 mprotect(0x402000, 4096, PROT_READ) = 0
+853095 mprotect(0x7f3864a27000, 8192, PROT_READ) = 0
+853095 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+853095 getrandom("\xbf\x91\x80\x18\x2b\x16\x0f\xf5", 8, GRND_NONBLOCK) = 8
+853095 brk(NULL)                        = 0x3bf0000
+853095 brk(0x3c11000)                   = 0x3c11000
+853095 fstat(0<pipe:[5573294]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+853095 read(0<pipe:[5573294]>, "1 1 100\n2 5 5 -2 0 4 1\n", 4096) = 23
+853095 fstat(1</dev/pts/3<char 136:3>>, {st_mode=S_IFCHR|0600, st_rdev=makedev(0x88, 0x3), ...}) = 0
+853095 write(1</dev/pts/3<char 136:3>>, "25\n", 3) = 3
+853095 write(1</dev/pts/3<char 136:3>>, "-2 0 1 4 5\n", 11) = 11
+853095 read(0<pipe:[5573294]>, "", 4096) = 0
+853095 exit_group(0)                    = ?
+853095 +++ exited with 0 +++
